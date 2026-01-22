@@ -1,0 +1,339 @@
+
+//This is the folder structure for the project
+# Create directories
+$directories = @(
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\config",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\controller",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\dto\auth",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\dto\user",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\exception",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\model",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\repository",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\security\dto",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\service",
+    "gen-alpha-platform\backend\src\main\resources\db\migration",
+    "gen-alpha-platform\backend\src\test\java\com\genalpha\learningplatform",
+    "gen-alpha-platform\frontend\public",
+    "gen-alpha-platform\frontend\src\components\common",
+    "gen-alpha-platform\frontend\src\components\layout",
+    "gen-alpha-platform\frontend\src\components\auth",
+    "gen-alpha-platform\frontend\src\components\dashboard",
+    "gen-alpha-platform\frontend\src\pages",
+    "gen-alpha-platform\frontend\src\services",
+    "gen-alpha-platform\frontend\src\hooks",
+    "gen-alpha-platform\frontend\src\contexts",
+    "gen-alpha-platform\frontend\src\types",
+    "gen-alpha-platform\frontend\src\utils",
+    "gen-alpha-platform\frontend\dist",
+    "gen-alpha-platform\docs\api",
+    "gen-alpha-platform\docs\architecture",
+    "gen-alpha-platform\docs\deployment"
+)
+
+foreach ($dir in $directories) {
+    New-Item -ItemType Directory -Force -Path $dir
+}
+
+# Create files (simplified version - you can add more)
+$files = @(
+    # Root files
+    "gen-alpha-platform\.gitignore",
+    "gen-alpha-platform\README.md",
+    "gen-alpha-platform\docker-compose.yml",
+    "gen-alpha-platform\project-plan.md",
+    
+    # Backend files
+    "gen-alpha-platform\backend\pom.xml",
+    "gen-alpha-platform\backend\Dockerfile",
+    "gen-alpha-platform\backend\src\main\java\com\genalpha\learningplatform\LearningPlatformApplication.java",
+    # ... Add more files as needed
+)
+
+foreach ($file in $files) {
+    New-Item -ItemType File -Force -Path $file
+}
+
+Write-Host "✅ Project structure created successfully!" -ForegroundColor Green
+
+
+
+
+
+
+
+
+
+
+
+//This is the project requirement for my university Project
+
+
+Project Teams
+▪ Self-formation of 5-6 individuals into a team
+▪ Instructors to place students without a team into a random team.
+▪ Finalize team formation before the end of 1st week.
+▪ Enroll to groups on eLearn.
+▪ No switching of teams allowed after the 1st week.
+2Collaborative Software Development
+Theme: Curated Self-Learning for Gen-Alpha Culture
+Build a self-learning platform that helps users understand and engage with Gen-Alpha culture (e.g.,
+language, online practices, social references) through curated, high-quality learning content. The
+platform should emphasize intentional learning and reflection, rather than low-effort or
+unmoderated content.
+3Collaborative Software Development
+SMU Classification: Restricted
+Theme: Curated Self-Learning for Gen-Alpha Culture (core)
+▪ User accounts and profiles
+▪ Registration, authentication, and basic profile management
+▪ Role differentiation (e.g., learner, contributor, moderator/admin)
+▪ Learning content management
+▪ CRUD functionality for cultural concepts / explainers
+▪ CRUD functionality for lessons composed of multiple concepts
+▪ Lessons should define clear learning objectives and include quizzes or challenges
+▪ Learning progress tracking
+▪ Lesson enrollment and completion tracking
+▪ Quiz results and basic learning feedback
+▪ Simple indicators such as completed lessons or streaks
+▪ Content quality and moderation
+▪ Workflow for submitting, reviewing, approving, or rejecting content
+▪ Ability for users to flag low-quality or misleading content
+▪ Moderation features to explicitly counter “AI slop”
+▪ Backend system
+▪ RESTful API with documented endpoints (e.g., Swagger / OpenAPI)
+▪ Persistent storage for users, content, progress, and moderation data
+▪ Public deployment of the backend on a cloud platform 4Collaborative Software Development
+SMU Classification: Restricted
+Theme: Curated Self-Learning for Gen-Alpha Culture (extend)
+Extensions (choose at least one):
+▪ Online, AI-positive self-learning features
+▪ Guardrailed AI assistance for drafting or explaining concepts
+▪ Personalized learning paths or recommendations
+▪ Multimedia-heavy learning objectives (e.g., video-linked lessons)
+▪ Offline, action-based self-learning features
+▪ Offline learning activities or “quests” that encourage human interaction
+▪ Buddy or group-based challenges
+▪ Reflection or check-in mechanisms to record offline learning outcomes
+5Collaborative Software Development
+Project Grading
+▪ Agile process
+▪ Team to decide on stories, sprints, backlog, tracking, etc.
+▪ Team to assign own roles as project owner, Scrum master, etc.
+▪ Tools
+▪ Java, Spring Boot (mandatory), and other languages/frameworks as needed
+▪ Git (mandatory): Bitbucket/GitHub
+▪ Project management and tracking: Jira (recommended)
+▪ Public deployment of services
+▪ Team to choose deployment platforms (AWS, Azure, etc.)
+6Collaborative Software Development
+
+
+
+
+
+
+
+
+//This the tech stack
+Backend: Spring Boot + Java
+Frontend: React + JavaScript/TypeScript
+Database: PostgreSQL (Supabase)
+Version Control: Git (GitHub/Bitbucket)
+API Docs: Swagger/OpenAPI
+Deployment: AWS/Azure/Vercel
+
+
+
+
+
+//This the full prompt list
+🚀 Gen-Alpha Learning Platform - Complete Development Guide
+📋 Project Overview: Build a self-learning platform for Gen-Alpha culture using Spring Boot (Backend), React (Frontend), and PostgreSQL/Supabase (Database). This cheatsheet follows industry-standard practices for team collaboration.
+Backend: Spring Boot + Java
+Frontend: React + JavaScript/TypeScript
+Database: PostgreSQL (Supabase)
+Version Control: Git (GitHub/Bitbucket)
+API Docs: Swagger/OpenAPI
+Deployment: AWS/Azure/Vercel
+📌 Phase 0: Project Setup & Team Organization
+Step 0.1: Repository Setup
+✓ Tasks:
+Create GitHub/Bitbucket repository
+Set up branching strategy (main, develop, feature branches)
+Add team members as collaborators
+Create README.md with project description
+git init
+git branch -M main
+git remote add origin [YOUR_REPO_URL]
+git push -u origin main
+git checkout -b develop
+git push -u origin develop
+PROMPT TO AI:
+"I'm starting a Spring Boot + React + PostgreSQL project for a Gen-Alpha learning platform. Help me create: 1. A comprehensive README.md with project structure 2. A .gitignore file for Java/Spring Boot and React 3. A branching strategy document explaining our Git workflow (main, develop, feature branches) Include sections for: project description, tech stack, setup instructions, team members, and contribution guidelines."
+Step 0.2: Project Management Setup
+✓ Tasks:
+Set up Jira/Trello board
+Define user stories from requirements
+Create product backlog
+Plan Sprint 1 (Week 6)
+PROMPT TO AI:
+"Based on these requirements [paste core requirements], create: 1. User stories in format: 'As a [role], I want [feature], so that [benefit]' 2. Acceptance criteria for each story 3. Story point estimations (1, 2, 3, 5, 8, 13) 4. A sprint plan for 3 sprints (Sprint 1: Weeks 6-7, Sprint 2: Weeks 9-11, Sprint 3: Weeks 12-13) 5. Definition of Done checklist Organize by: Authentication & Users, Content Management, Learning Progress, Moderation, and Extensions."
+📌 Phase 1: Backend Foundation (Week 6 - Sprint 1 Start)
+Step 1.1: Spring Boot Project Initialization
+✓ Before Starting:
+Create feature branch from develop
+Assign task in Jira
+Update task status to "In Progress"
+git checkout develop
+git pull origin develop
+git checkout -b feature/backend-setup
+PROMPT TO AI:
+"Create a Spring Boot project structure with these specifications: - Java 17 or 21 - Spring Boot 3.x - Dependencies: Spring Web, Spring Data JPA, Spring Security, PostgreSQL Driver, Lombok, Validation, Springdoc OpenAPI - Package structure: controller, service, repository, model, dto, config, exception, security - Application.properties configured for PostgreSQL (Supabase connection) - Swagger/OpenAPI configuration - CORS configuration for React frontend - Global exception handler - Base response DTO wrapper Provide the pom.xml and complete folder structure."
+Git Workflow After Completing Feature:
+git add .
+git commit -m "feat: initial Spring Boot project setup with dependencies"
+git push origin feature/backend-setup
+# Create Pull Request on GitHub/Bitbucket
+# Request code review from team member
+# After approval, merge to develop
+⚠️ Commit Message Convention:
+- feat: new feature
+- fix: bug fix
+- docs: documentation
+- refactor: code refactoring
+- test: adding tests
+- chore: maintenance
+Step 1.2: Database Setup (Supabase)
+git checkout develop
+git pull origin develop
+git checkout -b feature/database-schema
+PROMPT TO AI:
+"Design a PostgreSQL database schema for Gen-Alpha learning platform: Tables needed: 1. users (id, username, email, password_hash, role, created_at, updated_at) 2. profiles (user_id FK, bio, avatar_url, streak_count, last_active) 3. concepts (id, title, description, content, created_by FK, status, created_at) 4. lessons (id, title, description, learning_objectives, created_by FK, status, created_at) 5. lesson_concepts (lesson_id FK, concept_id FK, order_index) 6. quizzes (id, lesson_id FK, title, passing_score) 7. quiz_questions (id, quiz_id FK, question_text, question_type, correct_answer) 8. user_lesson_progress (user_id FK, lesson_id FK, status, score, started_at, completed_at) 9. content_submissions (id, content_type, title, content, submitted_by FK, status, reviewed_by FK) 10. content_flags (id, content_id, content_type, flagged_by FK, reason, status) Provide: 1. SQL CREATE TABLE statements with proper constraints 2. Indexes for performance 3. Spring Boot JPA entity classes with relationships 4. Enum classes for status types Include proper foreign keys, cascading rules, and timestamps."
+# After AI generates SQL
+git add .
+git commit -m "feat: database schema design and JPA entities"
+git push origin feature/database-schema
+# Create PR and merge after review
+Step 1.3: User Authentication & Authorization
+git checkout develop
+git pull origin develop
+git checkout -b feature/auth-system
+PROMPT TO AI:
+"Implement Spring Security JWT authentication system: Requirements: 1. JWT token generation and validation 2. User registration endpoint (POST /api/auth/register) 3. User login endpoint (POST /api/auth/login) 4. Password encryption with BCrypt 5. Role-based authorization (LEARNER, CONTRIBUTOR, MODERATOR, ADMIN) 6. Security configuration with JWT filter 7. DTOs: RegisterRequest, LoginRequest, AuthResponse 8. Custom UserDetailsService implementation 9. JWT utility class for token operations 10. Exception handling for auth failures Provide complete code for: - SecurityConfig.java - JwtAuthenticationFilter.java - JwtTokenProvider.java - AuthController.java - AuthService.java - User entity with roles - UserRepository Include Swagger annotations for API documentation."
+git add .
+git commit -m "feat: JWT authentication and authorization system"
+git push origin feature/auth-system
+# Create PR, request review, merge to develop
+📌 Phase 2: Core Backend Features (Week 6-7)
+Step 2.1: User Profile Management
+git checkout develop
+git pull origin develop
+git checkout -b feature/user-profiles
+PROMPT TO AI:
+"Create user profile management endpoints: Endpoints: 1. GET /api/users/me - Get current user profile 2. PUT /api/users/me - Update current user profile 3. GET /api/users/{id} - Get user profile by ID (public info only) 4. PUT /api/users/me/avatar - Update avatar 5. GET /api/users/me/stats - Get learning statistics Features: - Profile entity with user relationship - ProfileDTO for responses - ProfileUpdateRequest DTO - Streak calculation logic - Privacy settings (public/private profiles) - Input validation - Authorization checks (users can only edit their own profile) Provide: ProfileController, ProfileService, ProfileRepository, DTOs, validation annotations."
+Step 2.2: Content Management - Concepts CRUD
+git checkout develop
+git pull origin develop
+git checkout -b feature/concepts-crud
+PROMPT TO AI:
+"Implement concept management with full CRUD operations: Endpoints: 1. POST /api/concepts - Create new concept (CONTRIBUTOR, MODERATOR, ADMIN) 2. GET /api/concepts - List all approved concepts (paginated) 3. GET /api/concepts/{id} - Get concept by ID 4. PUT /api/concepts/{id} - Update concept (owner or MODERATOR/ADMIN) 5. DELETE /api/concepts/{id} - Delete concept (owner or ADMIN) 6. GET /api/concepts/search?q={query} - Search concepts 7. GET /api/concepts/my-concepts - Get concepts created by current user Features: - Concept entity with status (DRAFT, PENDING, APPROVED, REJECTED) - Pagination and sorting support - Search functionality - Ownership validation - Rich text content support - Tags/categories for concepts - Created/updated timestamps - Soft delete option Provide: ConceptController, ConceptService, ConceptRepository, DTOs (ConceptRequest, ConceptResponse), custom queries, and OpenAPI documentation."
+git add .
+git commit -m "feat: concept CRUD operations with search and pagination"
+git push origin feature/concepts-crud
+# Create PR and merge
+Step 2.3: Content Management - Lessons CRUD
+git checkout develop
+git pull origin develop
+git checkout -b feature/lessons-crud
+PROMPT TO AI:
+"Implement lesson management system: Endpoints: 1. POST /api/lessons - Create lesson 2. GET /api/lessons - List all approved lessons (paginated) 3. GET /api/lessons/{id} - Get lesson with all concepts 4. PUT /api/lessons/{id} - Update lesson 5. DELETE /api/lessons/{id} - Delete lesson 6. POST /api/lessons/{id}/concepts - Add concept to lesson 7. DELETE /api/lessons/{id}/concepts/{conceptId} - Remove concept 8. PUT /api/lessons/{id}/concepts/reorder - Reorder concepts in lesson Features: - Lesson entity with many-to-many relationship to concepts - Learning objectives (list of strings) - Ordered concept list (using order_index) - Lesson status (DRAFT, PUBLISHED) - Estimated duration - Difficulty level (BEGINNER, INTERMEDIATE, ADVANCED) Provide: LessonController, LessonService, LessonRepository, LessonConceptRepository, DTOs, and concept ordering logic."
+Step 2.4: Quiz System
+git checkout develop
+git pull origin develop
+git checkout -b feature/quiz-system
+PROMPT TO AI:
+"Create quiz system for lessons: Endpoints: 1. POST /api/lessons/{id}/quizzes - Create quiz for lesson (CONTRIBUTOR+) 2. GET /api/lessons/{id}/quizzes - Get quizzes for lesson 3. POST /api/quizzes/{id}/questions - Add question to quiz 4. PUT /api/quizzes/{id}/questions/{questionId} - Update question 5. DELETE /api/quizzes/{id}/questions/{questionId} - Delete question 6. POST /api/quizzes/{id}/submit - Submit quiz answers (LEARNER) 7. GET /api/quizzes/{id}/results - Get quiz results Question Types: - MULTIPLE_CHOICE (single correct answer) - MULTI_SELECT (multiple correct answers) - TRUE_FALSE - SHORT_ANSWER Features: - Quiz and QuizQuestion entities - Answer validation logic - Score calculation - Passing threshold - Answer options storage (JSON) - Quiz attempt tracking - Immediate feedback option Provide: QuizController, QuizService, entities, DTOs (QuizSubmission, QuizResult), and scoring logic."
+📌 Phase 3: Learning Progress Tracking (Week 7)
+Step 3.1: Lesson Enrollment & Progress
+git checkout develop
+git pull origin develop
+git checkout -b feature/learning-progress
+PROMPT TO AI:
+"Implement learning progress tracking system: Endpoints: 1. POST /api/lessons/{id}/enroll - Enroll in lesson 2. GET /api/users/me/enrolled-lessons - Get all enrolled lessons 3. PUT /api/lessons/{id}/progress - Update progress (mark concept as completed) 4. POST /api/lessons/{id}/complete - Mark lesson as completed 5. GET /api/users/me/progress - Get overall learning progress 6. GET /api/users/me/dashboard - Get dashboard with stats Features: - UserLessonProgress entity (status: NOT_STARTED, IN_PROGRESS, COMPLETED) - Track completion percentage - Track time spent - Quiz scores storage - Streak calculation (consecutive days of learning) - Progress history - Certificate generation upon completion Dashboard Stats: - Total lessons completed - Current streak - Concepts learned - Total time spent - Average quiz score - Lessons in progress Provide: ProgressController, ProgressService, ProgressRepository, DTOs, streak calculation utility."
+Step 3.2: Learning Streaks & Achievements
+git checkout develop
+git pull origin develop
+git checkout -b feature/streaks-achievements
+PROMPT TO AI:
+"Add gamification features: Features: 1. Daily streak tracking 2. Streak freeze (allow 1-day gap) 3. Achievement system (First Lesson, Week Warrior, Quiz Master, etc.) 4. Leaderboard (optional) Endpoints: 1. GET /api/users/me/achievements - Get user achievements 2. GET /api/users/me/streak - Get streak information 3. POST /api/users/me/checkin - Daily check-in Provide: Achievement entity, achievement definitions, streak update logic, scheduled task for streak updates."
+📌 Phase 4: Content Moderation System (Week 7-9)
+Step 4.1: Content Submission Workflow
+git checkout develop
+git pull origin develop
+git checkout -b feature/content-moderation
+PROMPT TO AI:
+"Implement content moderation workflow: Endpoints: 1. POST /api/moderation/submit - Submit content for review (CONTRIBUTOR) 2. GET /api/moderation/pending - Get pending submissions (MODERATOR) 3. PUT /api/moderation/{id}/approve - Approve content (MODERATOR) 4. PUT /api/moderation/{id}/reject - Reject content with reason (MODERATOR) 5. GET /api/moderation/history - Get moderation history Features: - ContentSubmission entity (status: PENDING, APPROVED, REJECTED) - Submission workflow: Draft → Pending → Approved/Rejected - Rejection reasons - Moderator notes - Email notifications (optional) - Approval requires MODERATOR or ADMIN role Anti-AI Slop Features: - Content quality checklist - Minimum content length requirements - Source citation requirements - Human verification flags - Review rubric Provide: ModerationController, ModerationService, ContentSubmissionRepository, workflow logic, DTOs."
+Step 4.2: Content Flagging System
+git checkout develop
+git pull origin develop
+git checkout -b feature/content-flagging
+PROMPT TO AI:
+"Create content flagging system: Endpoints: 1. POST /api/content/{type}/{id}/flag - Flag content 2. GET /api/moderation/flags - Get all flags (MODERATOR) 3. PUT /api/moderation/flags/{id}/resolve - Resolve flag 4. DELETE /api/moderation/flags/{id}/dismiss - Dismiss flag Flag Reasons: - INACCURATE_INFO - AI_GENERATED_SLOP - INAPPROPRIATE_CONTENT - SPAM - PLAGIARISM - OTHER Features: - ContentFlag entity - Flag counting (auto-hide after X flags) - Duplicate flag prevention - Flag resolution workflow - Content status update based on flags Provide: FlagController, FlagService, FlagRepository, flag aggregation logic."
+📌 Phase 5: Extension Features (Week 9-11)
+Step 5.1: Extension Option A - AI-Powered Features
+git checkout develop
+git pull origin develop
+git checkout -b feature/ai-assistance
+PROMPT TO AI:
+"Implement guardrailed AI assistance (choose one approach): Option 1: OpenAI Integration 1. POST /api/ai/explain-concept - AI explains a concept 2. POST /api/ai/generate-quiz - AI generates quiz questions 3. POST /api/ai/feedback - AI provides learning feedback Option 2: Pre-approved AI Content 1. AI-generated content goes through moderation 2. Human review before publishing 3. AI assistance badge on content Guardrails: - Content length limits - Prompt injection prevention - Fact-checking requirements - Human oversight mandatory - Clear AI disclosure - Rate limiting Provide: AIService, integration with OpenAI API, prompt templates, safety filters, DTOs."
+Step 5.2: Extension Option B - Offline Learning Activities
+git checkout develop
+git pull origin develop
+git checkout -b feature/offline-activities
+PROMPT TO AI:
+"Create offline learning activities system: Endpoints: 1. GET /api/activities - Get available offline activities 2. POST /api/activities/{id}/start - Start an activity 3. POST /api/activities/{id}/complete - Complete with reflection 4. GET /api/users/me/activities - Get user's activity history Activity Types: - REAL_WORLD_QUEST (talk to someone, observe behavior) - GROUP_CHALLENGE (buddy system) - REFLECTION_JOURNAL - PRACTICE_EXERCISE Features: - Activity entity with instructions - User activity tracking - Reflection text storage - Buddy system (pair users) - Group challenges - Check-in reminders - Photo/evidence upload Provide: ActivityController, ActivityService, entities, buddy matching logic, DTOs."
+Step 5.3: Additional Feature - Learning Analytics
+git checkout develop
+git pull origin develop
+git checkout -b feature/analytics
+PROMPT TO AI:
+"Create learning analytics dashboard: Endpoints: 1. GET /api/analytics/overview - Platform overview stats (ADMIN) 2. GET /api/analytics/user/{id} - User analytics 3. GET /api/analytics/content - Content engagement metrics 4. GET /api/analytics/reports - Generate reports Metrics to Track: - Total users, active users, retention rate - Lesson completion rates - Average quiz scores - Most popular lessons - Learning time distribution - Engagement trends over time - Content quality metrics Provide: AnalyticsController, AnalyticsService, aggregation queries, chart data DTOs."
+📌 Phase 6: API Documentation & Testing (Week 9-10)
+Step 6.1: Swagger/OpenAPI Documentation
+PROMPT TO AI:
+"Enhance Swagger API documentation: Requirements: 1. Add @Operation, @ApiResponse annotations to all endpoints 2. Document all DTOs with @Schema 3. Add authentication documentation 4. Include example requests/responses 5. Group endpoints by tags 6. Document error responses 7. Add API versioning info Provide: Updated controller annotations, OpenAPIConfig.java, documentation best practices."
+Step 6.2: Unit & Integration Testing
+git checkout develop
+git pull origin develop
+git checkout -b feature/testing
+PROMPT TO AI:
+"Create comprehensive test suite: Test Types: 1. Unit tests for services (JUnit 5 + Mockito) 2. Integration tests for repositories 3. Controller tests with MockMvc 4. Authentication tests 5. Validation tests Test Coverage Goals: - Services: 80%+ coverage - Controllers: 70%+ coverage - Critical paths: 100% coverage Test Scenarios: - Happy path tests - Error handling tests - Edge cases - Authorization tests - Validation tests Provide: Test classes for AuthService, ConceptService, LessonService, ProgressService, test utilities, MockMvc setup, H2 test database config."
+📌 Phase 7: Frontend Development (Week 9-11)
+Step 7.1: React Project Setup
+git checkout develop
+git pull origin develop
+git checkout -b feature/frontend-setup
+PROMPT TO AI:
+"Create React project with TypeScript: Setup: 1. Create React app with Vite or Create React App 2. Install dependencies: React Router, Axios, React Query, Tailwind CSS 3. Folder structure: components, pages, services, hooks, context, utils, types 4. Environment variables for API URL 5. Axios interceptor for JWT tokens 6. Authentication context 7. Protected route component Dependencies: - react-router-dom - axios - @tanstack/react-query - tailwindcss - react-hook-form - zod (validation) - lucide-react (icons) Provide: package.json, folder structure, API service setup, auth context, route configuration."
+Step 7.2: Authentication Pages
+git checkout develop
+git pull origin develop
+git checkout -b feature/auth-pages
+PROMPT TO AI:
+"Create authentication pages: Pages Needed: 1. Login page (/login) 2. Register page (/register) 3. Forgot password page (optional) Features: - Form validation with react-hook-form + zod - Error message display - Loading states - JWT token storage (localStorage/sessionStorage) - Redirect after login - Protected route wrapper UI Components:
+
+
+
+
+
+
+
+
+
+
+
+
+
+I want you to continue based off where i left off my last prompt from another chat window, help me to do,
+give me full steps and where to go what to do what to set up
+
+[Insert Prompt]
